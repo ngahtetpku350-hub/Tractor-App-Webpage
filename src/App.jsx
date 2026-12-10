@@ -23,7 +23,8 @@ import {
   BarChart3,
   Moon,
   Sun,
-  Settings
+  Settings,
+  MapPin
 } from 'lucide-react';
 
 export default function App() {
@@ -32,8 +33,8 @@ export default function App() {
   const [activeScreenIndex, setActiveScreenIndex] = useState(0);
 
   // သင့်ရဲ့ Viber, Telegram, Messenger link များကို အစားထိုးထည့်ပါ
-  const VIBER_NUMBER = '+959764931148';
-  const TELEGRAM_USERNAME = '@tractorPromo';
+  const VIBER_NUMBER = '+959XXXXXXXXX';
+  const TELEGRAM_USERNAME = 'YOUR_TELEGRAM_USERNAME';
   const MESSENGER_USERNAME = 'YOUR_MESSENGER_USERNAME';
 
   const heroContacts = [
@@ -95,6 +96,11 @@ export default function App() {
       icon: Wrench,
       title: 'ပြုပြင်ထိန်းသိမ်းမှု',
       desc: 'ထွန်စက်ပြင်ဆင်စရိတ်နှင့် ထိန်းသိမ်းမှုမှတ်တမ်းများကို သိမ်းဆည်းနိုင်သည်။'
+    },
+    {
+      icon: MapPin,
+      title: 'ဧက လွယ်လွယ်တိုင်းနိုင်ခြင်း',
+      desc: 'GPS မြေပုံပေါ်တွင် ထောင့်မှတ်၍ ဖြစ်စေ၊ ပတ်လျှောက်၍ ဖြစ်စေ လယ်ဧကကို အလွယ်တကူ တိုင်းတာပြီး အလုပ်စာရင်းထဲ တိုက်ရိုက် ထည့်နိုင်သည်။'
     }
   ];
 
@@ -225,6 +231,19 @@ export default function App() {
         'Language တွင် မြန်မာ သို့မဟုတ် English ရွေးချယ်နိုင်ပြီး Light/Dark Mode ပြောင်းနိုင်ပါသည်။',
         'Font Size slider သို့မဟုတ် သေး / ပုံမှန် / ကြီး / အကြီးဆုံး ခလုတ်များဖြင့် စာလုံးအရွယ်အစားကို မိမိအဆင်ပြေသလို ချိန်ညှိနိုင်ပါသည်။'
       ]
+    },
+    {
+      id: 'gps-acre',
+      badge: '11 • GPS လယ်ဧက တိုင်းတာခြင်း',
+      title: 'ဧက လွယ်လွယ်တိုင်းနိုင်ခြင်း (GPS လယ်ဧက တိုင်း)',
+      icon: MapPin,
+      image: '/screens/s11.jpeg',
+      summary: 'မြေပုံပေါ်မှာ လယ်ကွက်ထောင့်အမှတ်များ ချမှတ်ခြင်း သို့မဟုတ် ပတ်လျှောက်တိုင်းတာခြင်းဖြင့် ဧက၊ စတုရန်းမီတာ (m²) နှင့် အမှတ်အရေအတွက်ကို ချက်ချင်းတွက်ချက်ပေးပြီး အလုပ်စာရင်းထဲ တိုက်ရိုက် ထည့်သွင်းနိုင်ပါသည်။',
+      howItWorks: [
+        'မြေပုံပေါ်တွင် "ထောင့်မှတ်မည်" ဖြင့် ထောင့်အမှတ်များ (1, 2, 3...) ချမှတ်ပါ သို့မဟုတ် "ပတ်လျှောက်တိုင်း:" ဖြင့် တိုင်းတာပါ။',
+        'တွက်ချက်ရရှိလာသော ဧကနှင့် m² အချက်အလက်များကို အပေါ်ဘက်တွင် ရှင်းလင်းစွာ ကြည့်နိုင်ပါသည်။',
+        'အောက်ဆုံးရှိ "ဧက ကို အလုပ်စာရင်းထဲ ထည့်မည်" ခလုတ်ကို နှိပ်ပြီး တိုင်းထားသည့် ဧကကို အလုပ်စာရင်းထဲ တစ်ခါတည်း ထည့်သွင်းနိုင်ပါသည်။'
+      ]
     }
   ];
 
@@ -263,6 +282,7 @@ export default function App() {
         'Unlimited Tractor Records',
         'Unlimited Customer Records',
         'Advanced Financial Reports',
+        'Data Export',
         'All Pro Features'
       ],
       noteTitle: '1 Year Pro License',
@@ -282,6 +302,7 @@ export default function App() {
         'Unlimited Tractor Records',
         'Unlimited Customer Records',
         'Advanced Financial Reports',
+        'Data Export',
         'All Pro Features'
       ],
       noteTitle: 'Lifetime Pro License',
@@ -318,6 +339,7 @@ export default function App() {
           <nav className="hidden md:flex items-center gap-7">
             <a href="#features" className="text-sm font-semibold text-[#53645A] hover:text-[#1D603B]">Features</a>
             <a href="#theme-modes" className="text-sm font-semibold text-[#53645A] hover:text-[#1D603B]">Light &amp; Dark</a>
+            <a href="#gps-acre-feature" className="text-sm font-semibold text-[#53645A] hover:text-[#1D603B]">GPS Acre</a>
             <a href="#screens-guide" className="text-sm font-semibold text-[#53645A] hover:text-[#1D603B]">App Guide</a>
             <a href="#plans" className="text-sm font-semibold text-[#53645A] hover:text-[#1D603B]">Pricing</a>
             <a href="#ios-guide" className="text-sm font-semibold text-[#53645A] hover:text-[#1D603B]">iOS Guide</a>
@@ -350,6 +372,7 @@ export default function App() {
             {[
               ['Features', '#features'],
               ['Light & Dark Mode', '#theme-modes'],
+              ['GPS Acre Measurement', '#gps-acre-feature'],
               ['App Guide', '#screens-guide'],
               ['Pricing Plans', '#plans'],
               ['iOS Guide', '#ios-guide']
@@ -516,7 +539,7 @@ export default function App() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
             {features.map((feature, index) => {
               const Icon = feature.icon;
               return (
@@ -574,6 +597,46 @@ export default function App() {
                   className="w-full h-auto object-cover block"
                 />
               </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      {/* DEDICATED GPS ACRE MEASUREMENT SECTION */}
+      <section id="gps-acre-feature" className="py-12 sm:py-16 bg-white border-b border-[#EDF1EA]">
+        <div className="max-w-4xl mx-auto px-3 sm:px-6">
+
+          <div className="text-center mb-6 sm:mb-8 space-y-2">
+            <div className="inline-flex items-center justify-center gap-1.5 py-1.5 px-3 rounded-full bg-[#EAF4E9] text-xs font-extrabold text-[#1D603B]">
+              <MapPin size={14} className="shrink-0" />
+              <span>GPS လယ်ဧက တိုင်းတာခြင်း</span>
+            </div>
+            <h2 className="text-xl sm:text-3xl font-extrabold tracking-tight text-[#17251C]">
+              ဧက လွယ်လွယ်တိုင်းနိုင်ခြင်း
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center max-w-3xl mx-auto">
+            <div className="md:col-span-5 flex justify-center">
+              <div className="w-full max-w-[260px] rounded-2xl sm:rounded-3xl border-[3px] sm:border-[5px] border-[#17251C] bg-[#17251C] overflow-hidden shadow-lg">
+                <img
+                  src="/screens/s11.jpeg"
+                  alt="GPS လယ်ဧက တိုင်းတာခြင်း Screen"
+                  className="w-full h-auto object-cover block"
+                />
+              </div>
+            </div>
+
+            <div className="md:col-span-7 space-y-3 bg-[#FAFCF9] border border-[#E8EEE6] rounded-2xl p-5 sm:p-6">
+              <h3 className="text-base sm:text-lg font-extrabold text-[#17251C]">
+                ကွင်းဆင်းတိုင်းစရာမလိုဘဲ ဧက အလွယ်တကူ တွက်ချက်နိုင်သည်
+              </h3>
+              <ul className="space-y-2 text-xs sm:text-sm text-[#53645A] leading-6">
+                <li>• <strong>ထောင့်မှတ်မည်:</strong> မြေပုံပေါ်တွင် လယ်ကွက်ထောင့်အမှတ်များ ချမှတ်ပြီး ဧကနှင့် m² ကို ချက်ချင်းတွက်ချက်နိုင်သည်။</li>
+                <li>• <strong>ပတ်လျှောက်တိုင်း:</strong> လယ်ကွက်တစ်လျှောက် လမ်းလျှောက်/မောင်းနှင်၍ တိုင်းတာနိုင်သည်။</li>
+                <li>• <strong>အလုပ်စာရင်းထဲ ထည့်မည်:</strong> ရရှိလာသော ဧကကို အလုပ်သစ်စာရင်းထဲ တစ်ခါတည်း တိုက်ရိုက်ထည့်သွင်းနိုင်သည်။</li>
+              </ul>
             </div>
           </div>
 
