@@ -32,9 +32,9 @@ export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeScreenIndex, setActiveScreenIndex] = useState(0);
 
-  // သင့်ရဲ့ Viber, Telegram, Messenger link များကို အစားထိုးထည့်ပါ
-  const VIBER_NUMBER = '+959XXXXXXXXX';
-  const TELEGRAM_USERNAME = 'YOUR_TELEGRAM_USERNAME';
+  // Viber, Telegram, Messenger link များ
+  const VIBER_NUMBER = '09764931148';
+  const TELEGRAM_USERNAME = 'tractorPromo';
   const MESSENGER_USERNAME = 'YOUR_MESSENGER_USERNAME';
 
   const heroContacts = [
@@ -1004,9 +1004,14 @@ export default function App() {
             <span className="font-bold">Tractor Rental</span>
           </div>
 
-          <p className="text-xs text-[#A3B5A7]">
-            © {new Date().getFullYear()} Tractor Rental App. All rights reserved.
-          </p>
+          <div className="text-center sm:text-right space-y-1">
+            <p className="text-xs text-[#E2EEE2] font-semibold">
+              Developed by Thue Htet Naing
+            </p>
+            <p className="text-xs text-[#A3B5A7]">
+              © {new Date().getFullYear()} Tractor Rental App. All rights reserved.
+            </p>
+          </div>
         </div>
       </footer>
 
