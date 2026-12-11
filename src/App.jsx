@@ -32,10 +32,10 @@ export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeScreenIndex, setActiveScreenIndex] = useState(0);
 
-  // Viber, Telegram, Messenger link များ
+  // Viber, Telegram, Facebook Page link များ
   const VIBER_NUMBER = '09764931148';
   const TELEGRAM_USERNAME = 'tractorPromo';
-  const MESSENGER_USERNAME = 'YOUR_MESSENGER_USERNAME';
+  const FACEBOOK_PAGE_URL = 'https://www.facebook.com/share/1K5R9UK1o1/?mibextid=wwXIfr';
 
   const heroContacts = [
     {
@@ -49,8 +49,8 @@ export default function App() {
       bgClass: 'bg-[#24A1DE] hover:bg-[#1B8BC2] text-white'
     },
     {
-      name: 'Facebook Messenger',
-      href: `https://m.me/${MESSENGER_USERNAME}`,
+      name: 'Facebook Page',
+      href: FACEBOOK_PAGE_URL,
       bgClass: 'bg-[#0084FF] hover:bg-[#006FD6] text-white'
     }
   ];
@@ -69,8 +69,8 @@ export default function App() {
         bgClass: 'bg-[#24A1DE] text-white hover:opacity-95'
       },
       {
-        name: 'Messenger',
-        href: `https://m.me/${MESSENGER_USERNAME}?text=${msg}`,
+        name: 'Facebook',
+        href: FACEBOOK_PAGE_URL,
         bgClass: 'bg-[#0084FF] text-white hover:opacity-95'
       }
     ];
