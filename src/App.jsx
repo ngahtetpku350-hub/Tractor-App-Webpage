@@ -36,6 +36,7 @@ export default function App() {
   const VIBER_NUMBER = '09764931148';
   const TELEGRAM_USERNAME = 'tractorPromo';
   const FACEBOOK_PAGE_URL = 'https://www.facebook.com/share/1K5R9UK1o1/?mibextid=wwXIfr';
+  const APK_URL = 'https://drive.google.com/file/d/1H6-19OFdEuakinLYvzOoYNzzWhzUiKJl/view?usp=sharing';
 
   const heroContacts = [
     {
@@ -347,7 +348,7 @@ export default function App() {
 
           <div className="flex items-center gap-3">
             <a
-              href="https://github.com/ngahtetpku350-hub/Tractor-App-Webpage/releases/download/v1.0.0/app-release.apk"
+              href={APK_URL}
               type="application/vnd.android.package-archive"
               onClick={handleDownload}
               className="hidden sm:inline-flex items-center gap-2 bg-[#1D603B] hover:bg-[#164B2D] text-white px-4 py-2.5 rounded-xl text-sm font-bold transition"
@@ -423,7 +424,7 @@ export default function App() {
               <div className="space-y-4">
                 <div className="flex flex-wrap gap-3">
                   <a
-                    href="https://github.com/ngahtetpku350-hub/Tractor-App-Webpage/releases/download/v1.0.0/app-release.apk"
+                    href={APK_URL}
                     type="application/vnd.android.package-archive"
                     onClick={handleDownload}
                     className="inline-flex items-center gap-3 bg-[#1D603B] hover:bg-[#164B2D] text-white px-7 py-4 rounded-2xl font-bold shadow-lg shadow-[#1D603B]/15 transition-all hover:-translate-y-1"
@@ -915,7 +916,7 @@ export default function App() {
               </div>
 
               <a
-                href="https://github.com/ngahtetpku350-hub/Tractor-App-Webpage/releases/download/v1.0.0/app-release.apk"
+                href={APK_URL}
                 type="application/vnd.android.package-archive"
                 onClick={handleDownload}
                 className="shrink-0 inline-flex items-center gap-3 bg-white text-[#1D603B] hover:bg-[#EAF4E9] px-7 py-4 rounded-2xl font-bold transition"
