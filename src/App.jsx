@@ -344,6 +344,7 @@ export default function App() {
             <a href="#screens-guide" className="text-sm font-semibold text-[#53645A] hover:text-[#1D603B]">App Guide</a>
             <a href="#plans" className="text-sm font-semibold text-[#53645A] hover:text-[#1D603B]">Pricing</a>
             <a href="#ios-guide" className="text-sm font-semibold text-[#53645A] hover:text-[#1D603B]">iOS Guide</a>
+            <a href="/delete-account.html" className="text-sm font-semibold text-[#53645A] hover:text-[#1D603B]">Delete Account</a>
           </nav>
 
           <div className="flex items-center gap-3">
@@ -375,7 +376,8 @@ export default function App() {
               ['GPS Acre Measurement', '#gps-acre-feature'],
               ['App Guide', '#screens-guide'],
               ['Pricing Plans', '#plans'],
-              ['iOS Guide', '#ios-guide']
+              ['iOS Guide', '#ios-guide'],
+              ['Delete Account', '/delete-account.html']
             ].map(([label, href]) => (
               <a
                 key={href}
@@ -992,6 +994,31 @@ export default function App() {
         </div>
       </section>
 
+      {/* ACCOUNT DELETION */}
+      <section id="delete-account" className="py-16 bg-[#F7FAF5] border-t border-[#EDF1EA]">
+        <div className="max-w-5xl mx-auto px-5 md:px-8">
+          <div className="rounded-[28px] border border-[#DFE8DD] bg-white p-7 md:p-10">
+            <p className="text-xs font-bold tracking-[2px] uppercase text-[#37814F] mb-3">
+              Account Deletion
+            </p>
+            <h2 className="text-3xl md:text-4xl font-extrabold mb-4">
+              Tractor Rental account ကို Delete လုပ်နည်း
+            </h2>
+            <p className="text-sm md:text-base text-[#718076] leading-7 mb-6">
+              App ထဲရှိ gear icon ကိုနှိပ်၍ Account &amp; Settings သို့ဝင်ပြီး Delete Account ကိုရွေးနိုင်ပါသည်။
+              Delete Account option မတွေ့ပါက အောက်ပါ public account deletion page သို့ဝင်၍ လုပ်ဆောင်ပုံကို ဖတ်ရှုပါ။
+            </p>
+            <a
+              href="/delete-account.html"
+              className="inline-flex items-center gap-2 bg-[#1D603B] hover:bg-[#164B2D] text-white px-6 py-3 rounded-xl font-bold text-sm transition"
+            >
+              Account deletion instructions
+              <ArrowRight size={17} />
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* FOOTER */}
       <footer className="bg-[#14291C] text-white py-8">
         <div className="max-w-6xl mx-auto px-5 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -1009,6 +1036,9 @@ export default function App() {
             <p className="text-xs text-[#A3B5A7]">
               © {new Date().getFullYear()} Tractor Rental App. All rights reserved.
             </p>
+            <a href="/delete-account.html" className="text-xs text-[#C9D8CB] hover:text-white underline underline-offset-4">
+              Delete Account
+            </a>
           </div>
         </div>
       </footer>
