@@ -36,7 +36,7 @@ export default function App() {
   const VIBER_NUMBER = '09764931148';
   const TELEGRAM_USERNAME = 'tractorPromo';
   const FACEBOOK_PAGE_URL = 'https://www.facebook.com/share/1K5R9UK1o1/?mibextid=wwXIfr';
-  const APK_URL = 'https://drive.google.com/file/d/1tCLsgsevFcpfHvcCn3v9HXqcbfmEaIis/view?usp=drive_link';
+  const APK_URL = 'https://drive.google.com/file/d/1Dkrc7o7q6KjHDdjqGcNlVFaY2NHchnq_/view?usp=sharing';
 
   const heroContacts = [
     {
