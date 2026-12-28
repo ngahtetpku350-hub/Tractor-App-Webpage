@@ -432,7 +432,7 @@ export default function App() {
                     className="inline-flex items-center gap-3 bg-[#1D603B] hover:bg-[#164B2D] text-white px-7 py-4 rounded-2xl font-bold shadow-lg shadow-[#1D603B]/15 transition-all hover:-translate-y-1"
                   >
                     <Download size={19} />
-                    {downloaded ? 'Downloading APK...' : 'Update PractorPro - ထွန်စက်စာရင်းစစ်'}
+                    {downloaded ? 'Downloading APK...' : 'Download OR Update PractorPro - ထွန်စက်စာရင်းစစ်'}
                   </a>
 
                   <a
